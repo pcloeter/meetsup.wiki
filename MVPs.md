@@ -1,6 +1,6 @@
 # MVP List
 
-## MeetSup, a clone of Meetup, is a social networking site that allows users to create new groups, join groups in their area, and connect with others who have similar interests!
+_## MeetSup_, a clone of Meetup, is a social networking site that allows users to create new groups, join groups in their area, and connect with others who have similar interests!
 
 
 ### 1. Hosting on Heroku 
