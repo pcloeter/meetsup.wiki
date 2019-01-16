@@ -15,13 +15,14 @@
   + Users can view and join groups
  
 ### 4. Events and RSVPs 
-
+  + Users (members) can create events in their groups
+  + Users (members) can RSVP to events in their groups
 
 ### 5. Calendar (on group page) 
-
+  + A calendar on the group page displays upcoming events to all users
 
 ### 6. Search by location and group info (name, description) (01/31/2019, 1 day)
- 
+  + Users can search for groups based on location
+  + Users can search for groups based on group topic
 
 ### 7. Production README (02/01/2019, 0.5 days)
-
