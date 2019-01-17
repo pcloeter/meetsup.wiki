@@ -78,4 +78,4 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, foreign key          |
-| `subject`            | string    | not null, foreign key          |
+| `subject`            | string    | not null         |
