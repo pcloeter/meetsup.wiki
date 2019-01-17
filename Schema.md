@@ -26,6 +26,7 @@
 | `latitude`           | string    | not null                       |
 | `longitude`          | string    | not null                       |
 | `organizer_id`       | integer   | not null, indexed, foreign key |
+| `interest_id`        | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -78,4 +79,4 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, foreign key          |
-| `subject`            | string    | not null         |
+| `subject`            | string    | not null                       |
