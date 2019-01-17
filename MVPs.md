@@ -12,14 +12,18 @@
 
 ### 3. Groups and Joining groups 
   + Logged in users can create groups
-  + Users can view and join groups
+  + Logged in users can join groups
+  + Users can view groups
+  + Group organizers can edit their groups
  
 ### 4. Events and RSVPs 
-  + Users (members) can create events in their groups
+  + Users (members) can create events in their group
   + Users (members) can RSVP to events in their groups
+  + Event hosts can edit their events
 
 ### 5. Calendar (on group page) 
   + A calendar on the group page displays upcoming events to all users
+  + A calendar button on the main page points to upcoming events from various groups
 
 ### 6. Search by location and group info (name, description) (01/31/2019, 1 day)
   + Users can search for groups based on location
