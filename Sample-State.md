@@ -17,7 +17,7 @@
       1: {
         id: 1,
         username: "sjohnson",
-        email: "sjohnson@gmail.com,
+        email: "sjohnson@gmail.com",
         bio: "Just a city girl, born and raised ... in the city",
       },
       5: {
