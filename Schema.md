@@ -23,6 +23,8 @@
 | `title`              | string    | not null                       |
 | `description`        | text      | not null                       |
 | `city`               | string    | not null                       |
+| `latitude`           | string    | not null                       |
+| `longitude`          | string    | not null                       |
 | `organizer_id`       | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
@@ -32,8 +34,11 @@
 ## `memberships`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
+| `id`              | integer   | primary key               |
 | `user_id`         | integer   | not null, foreign key     |
 | `group_id`        | integer   | not null, foreign key     |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
 + `user_id` references `users`
 + `group_id` references `group`
@@ -48,7 +53,6 @@
 | `title`              | string    | not null                       |
 | `details`            | text      | not null                       |
 | `address`            | string    | not null                       |
-| `creator_id`         | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -62,7 +66,9 @@
 |:---------------------|:---------:|:-------------------------------|
 | `user_id`            | integer   | not null, foreign key          |
 | `event_id`           | integer   | not null, foreign key          |
-| `rsvp`               | boolean   | not null                       |  
+| `rsvp`               | boolean   | not null                       |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |  
 
 + `user_id` references `users`  
 + `event_id` references `event`
@@ -72,3 +78,4 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, foreign key          |
+| `subject`            | string    | not null, foreign key          |
