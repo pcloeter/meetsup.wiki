@@ -18,19 +18,19 @@
         id: 1,
         username: "sjohnson",
         email: "sjohnson@gmail.com,
-        bio: "Just a city girl, born and raised ... in the city" 
+        bio: "Just a city girl, born and raised ... in the city",
       },
       5: {
         id: 5,
         username: "clinteastwood",
-        email: "clinteastwood@clinteastwood.com,
+        email: "clinteastwood@clinteastwood.com",
         bio: "I'm Clint Eastwood. How about that?" 
       },
       61: {
         id: 61,
         username: "Jessica",
-        email: "jessica@gmail.com,
-        bio: "I got "jessica@gmail.com"... Amazing, right? I like movies and yoga." 
+        email: "jessica@gmail.com",
+        bio: "I got "jessica@gmail.com"... Amazing, right? I like movies and yoga.",
       },
       135: {
         id: 135,
