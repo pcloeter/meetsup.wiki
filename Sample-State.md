@@ -35,7 +35,7 @@
       135: {
         id: 135,
         username: "groupie-dude",
-        email: "dude@yahoo.com,
+        email: "dude@yahoo.com",
         bio: "I just love being social! I'll totally join your group!" 
       },
     }
