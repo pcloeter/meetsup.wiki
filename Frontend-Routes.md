@@ -1,11 +1,11 @@
 ## Frontend Routes
 
-### ### ### + `Root`
-### ### ###   + `App`
++ `Root`
+  + `App`
 
-### ### ###     + `NavBar`
-### ### ###      `_-render main component with routes below-_`
-### ### ###     + `Footer`
+     + `NavBar`
+     `_-render main component with routes below-_`
+     + `Footer`
 
 ------------------------------
 
