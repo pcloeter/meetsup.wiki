@@ -4,7 +4,7 @@
   + `App`
 
      + `NavBar`
-     `_-render main component with routes below-_`
+     `_-render main component-_`
      + `Footer`
 
 ------------------------------
