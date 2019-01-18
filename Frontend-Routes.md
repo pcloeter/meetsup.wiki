@@ -4,7 +4,7 @@
   + `App`
 
      + `NavBar`
-     `*render main component*`
+     * `*render main component*`
      + `Footer`
 
 ------------------------------
