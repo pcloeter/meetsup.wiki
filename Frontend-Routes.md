@@ -4,7 +4,7 @@
   + `App`
 
     + `NavBar`
-    ---render main component with routes below---
+     --render main component with routes below--
     + `Footer`
 
 ------------------------------
@@ -21,10 +21,10 @@
 
 + `/groups/:groupId`
   + `GroupShow`
-     * EventIndex
-        *EventIndexItem
-     * MembersShow
-        *MembersShowMember
+     * `EventIndex`
+        * `EventIndexItem`
+     * `MembersShow`
+        * `MembersShowMember`
 
 + `/groups/:interestsId`
   + `GroupInterestShow`
