@@ -10,7 +10,9 @@
         description: "A group for fast-paced New Yorkers committed to inner peace."
         city: "New York City"
         organizerId: 1,
-        interestIds: [1, 6, 33, 58]
+        memberIds: [1, 5, 61, 135],
+        eventIds: [22, 31, 37],
+        interestIds: [1, 6, 33, 58],
       },
     },
     users: {
