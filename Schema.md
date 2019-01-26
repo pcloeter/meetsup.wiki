@@ -23,8 +23,8 @@
 | `title`              | string    | not null                       |
 | `description`        | text      | not null                       |
 | `city`               | string    | not null                       |
-| `latitude`           | string    | not null                       |
-| `longitude`          | string    | not null                       |
+| `latitude`           | float     | not null                       |
+| `longitude`          | float     | not null                       |
 | `organizer_id`       | integer   | not null, indexed, foreign key |
 | `interest_id`        | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
