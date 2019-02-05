@@ -77,7 +77,7 @@
 
 
 
----- BONUS -----
+# ---- BONUS -----
 
 ## `interests`
 | column name          | data type | details                        |
