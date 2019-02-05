@@ -74,6 +74,7 @@
 + `user_id` references `users`  
 + `event_id` references `event`
 
+---- BONUS -----
 
 ## `interests`
 | column name          | data type | details                        |
