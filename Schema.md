@@ -74,6 +74,9 @@
 + `user_id` references `users`  
 + `event_id` references `event`
 
+
+
+
 ---- BONUS -----
 
 ## `interests`
